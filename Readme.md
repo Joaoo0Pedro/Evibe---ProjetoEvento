@@ -49,6 +49,13 @@ Site: https://open-meteo.com/
 3. Aguarde a sincronização do Gradle.
 4. Execute o aplicativo em um emulador ou dispositivo Android.
 
+## Objetivo acadêmico
+
+O projeto foi desenvolvido com o objetivo de aplicar na prática
+os conhecimentos adquiridos durante o curso de Análise e
+Desenvolvimento de Sistemas, utilizando recursos de desenvolvimento
+Android, armazenamento local e consumo de API externa.
+
 ## Desenvolvedor
 
-Projeto acadêmico desenvolvido individualmente por João Pedro.
+Projeto acadêmico desenvolvido individualmente por João Pedro Goulart.
